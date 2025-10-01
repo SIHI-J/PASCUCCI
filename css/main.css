@@ -1,0 +1,283 @@
+@charset "utf-8";
+
+main{}
+.main_visual{
+  position:relative;
+  width:100%;overflow:hidden;
+  /* height:70vh; 높이 상대단위 */
+}
+.main_visual .swiper{position:relative;  width:100%;height:100vh;}
+.main_visual > h2{display:none;}
+.main_visual img{
+  display:block;width:100%;height:100%;object-fit: cover;
+}
+
+#cont1, #cont3, #cont4, #cont5{
+  width:1200px;
+  margin:60px auto; /* 화면 중앙에 콘텐츠 배치 */
+  padding:60px 0px 80px 0px;
+}
+
+/* 2콘텐츠 파스쿠치 스토리 */
+#cont1{padding:40px 0px;}
+.c_title {
+  font-size: 2rem; /* 상대적인 단위 사용 */
+  line-height: 2.5rem;
+}
+.sub_title {
+  font-size: 1rem;
+  font-family: '바탕체', sans-serif;
+}
+
+.c_title, .sub_title, .t_menu{
+  text-align:center;
+}
+
+.t_menu{padding-top:60px;}
+
+/* 탭메뉴 서식 */
+.t_menu .mnu_btn{
+  display:inline-block;
+  width:100px;
+  margin:0px 10px;
+  padding:6px 0px;
+  font-size:16px;
+  border-radius:20px;
+  cursor:pointer;
+  background-color:#211613;
+  color:#FAF9F9;
+}
+.t_menu input[type=radio]{display:none;}
+.t_menu input[type=radio]:checked + .mnu_btn{
+  background-color:#E41937;
+}
+/* 시즌메뉴박스, 인기메뉴 박스 숨기기 */
+.s_menu, .b_menu{display:none;}
+#tab_01:checked ~ .s_menu{display:block;}
+#tab_02:checked ~ .b_menu{display:block;}
+
+/* 스와이퍼 슬라이드 */
+
+.swiper-pagination-bullet{
+  transition:0.5s;
+}
+.swiper-pagination-bullet-active{
+  background-color:#E41937;
+  width:50px;border-radius:10px;
+}
+.swiper .swiper-button-prev,
+.swiper .swiper-button-next{color:#E41937;}
+
+.mySwiper2, .mySwiper3{
+  position:relative;
+  padding-top:40px;
+}
+.mySwiper2 .swiper-slide
+, .mySwiper3 .swiper-slide{
+  text-align:center;
+}
+.mySwiper2 figure, .mySwiper3 figure{
+  width:220px;height:250px;
+  /* margin:0 auto; */
+  display:inline-block;
+}
+.mySwiper2 figure img, .mySwiper3 figure img{width:100%;}
+
+/* 이벤트으 슬라이드 */
+#cont2{
+  width:100%;
+  background-color:#ebebeb;
+  margin:60px auto;
+  padding:60px 0px 80px 0px;
+}
+.mySwiper4{
+  width:1200px;
+  margin:50px auto 0 auto;
+  overflow:visible;
+}
+.mySwiper4 ul{
+  width:90%;
+  margin:0 auto;
+  display:flex;
+  justify-content:space-around;
+}
+.mySwiper4 li{
+  width:330px;
+  height:230px;
+  overflow:hidden;
+  background-color:#cccccc;
+}
+.mySwiper4 li img{
+  width:100%;
+}
+.mySwiper4 li img:hover{filter: brightness(0.8);}
+.mySwiper4 .swiper-pagination{
+  bottom:-40px !important;
+}
+
+/* 더보기버튼 */
+.more_btn{
+  margin-top:80px; 
+  cursor: pointer;}
+.more_btn a{
+  display: block; 
+  width: 150px; height: 32px; margin: 70px auto 0px auto;  
+  border: 1px solid #211613; border-radius: 4px;
+  box-sizing: border-box;
+  color: #211613;
+  font-size:14px;
+  line-height: 32px;
+  background:#ffffff;
+  transition:0.3s;
+  text-align:center;
+}
+.more_btn>a:hover{
+  box-sizing: border-box;
+  border: none;
+  background-color: #e41937;
+  color: #ffffff;
+}
+/* 뉴스늇 */
+.news .newslist{
+  margin-top: 90px;
+  display: grid;
+  justify-content: center;
+  grid-gap:20px;
+  grid-template-columns: repeat(2, 600px);
+  
+}
+.newslist li{
+  width: 600px;
+  border-radius: 10px;
+  background-color: #f7f7f7;
+}
+.newslist li a{}
+.newslist li a figure{
+  display: inline-block;
+  text-align: center;
+  position: relative;
+}
+.newslist div{
+  display: inline-block;margin: 30px;
+  justify-content: center;
+  position: relative;
+  width: 170px; height: 170px;
+  overflow: hidden;
+}
+.newslist li a figure img{
+  display: inline-block;
+  height: 100%; width: 100%;
+  position: relative;  
+  object-fit: cover;
+  overflow: hidden;
+  object-position: center;
+  transition: 0.2s;
+}
+.newslist li a figure img:hover{
+  transform: scale(1.1);
+}
+.newslist li a figcaption{
+  position: absolute;
+  display: inline-block;
+  width: 300px; height: 170px;
+  padding: 30px;
+}
+.newslist li a figcaption .n_name{
+  font-weight: bold; font-size: 14px;
+  padding-bottom: 30px; line-height: 20px;
+}
+.newslist li a figcaption .n_txt{
+  line-height: 20px; font-size: 12px;
+  padding-top: 30px;
+}
+.newslist li a figcaption .n_date{
+  position: absolute; right: 30px; bottom:30px;
+}
+/*  집에가고싶다아아ㅏㅠ.ㅠ*/
+#cont4{height:560px;}
+.content_wrap{
+  margin: 0px auto; 
+  margin-top:60px;}
+
+.content_wrap > ul{
+  display:flex;
+  justify-content:space-around;
+  position:relative;
+}
+.content_wrap > ul > li{
+  width: 290px; height: 290px;
+  border-radius: 50%;
+  border: 1px solid transparent;
+  transition: 0.3s;
+}
+.content_wrap > ul > li:hover{
+  border:1px solid #6A1820;
+}
+.content_wrap>ul>li:hover img{
+  transform: translateY(-10px) scale(1.1);
+}
+.content_wrap > ul > li:hover::before{
+  content:"";
+  display:block;
+  width:52px;height:32px;
+  background-image:url('../images/tri.png');
+  position:absolute;
+  bottom:-48px;
+  z-index:10;
+}
+.content_wrap>ul>li:first-child:hover::before{
+  left:170px;
+}
+.content_wrap>ul>li:nth-child(2):hover::before{
+  left:580px;
+}
+.content_wrap>ul>li:nth-child(3):hover::before{
+  right:170px;
+}
+
+.content_wrap .circle{
+  width:280px;height:280px;
+  border-radius:50%;
+  background-color:#6A1820;
+  text-align:center;
+  transform: translate(6px, 5px);
+  transition: 0.3s;
+}
+.content_wrap .circle:hover{
+  background-color: #693338;
+}
+.content_wrap .circle a{
+  display: inline-block;
+  padding-top: 80px;
+}
+.content_wrap .circle a img{
+  width: 50px;
+  padding-bottom: 20px;
+  transition: 0.3s;
+}
+.content_wrap .circle a span{
+  display:block;
+  color:#ffffff;
+  font-size: 18px;
+}
+
+
+.caption{
+  width: 1200px; height: 150px;
+  border:1px solid #6A1820;
+  border-radius:100px;
+  position:absolute;
+  top:325px; left: 0px;
+  background-color:#ffffff;
+  z-index:1;
+  display:none;
+  transition: 0.3s;
+}
+.caption>p{
+  position: absolute;
+  width: 1000px; height: 80px;
+  font-size: 18px;
+  text-align: justify;
+  left: 50%; top: 54%; transform: translate(-50%,-50%);
+}
+.content_wrap > ul > li:hover .caption{display:block;}
